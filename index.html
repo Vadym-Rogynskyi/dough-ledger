@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dough Ledger</title>
+<meta name="description" content="Scale any bread by baker&#x27;s percentage, work out the water temperature, and plan the bake around when you are awake.">
+<meta property="og:title" content="Dough Ledger">
+<meta property="og:description" content="Scale any bread by baker&#x27;s percentage, work out the water temperature, and plan the bake around when you are awake.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/dough-ledger/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/dough-ledger/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#B4632A">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="h"><h1>Dough Ledger</h1><canvas id="lf" role="img" aria-label="Drawing of the finished loaf"></canvas></div><nav class="f" id="f" aria-label="Formulas"></nav><main><section><h2 id="n"></h2><div class="y"><label>Loaves<input id="q" type="number" min="1" value="2"></label><label>Grams each<input id="g" type="number" min="50" step="10" value="850"></label><label>Kitchen °F<input id="k" type="number" min="55" max="95" value="72"></label></div><div class="i"><span>Flour is always 100%</span><span style="text-align:right">Percent</span><span style="text-align:right">Weigh</span></div><div id="i"></div><p class="note" id="h"></p></section>
+<section><h2>The day</h2><div class="w"><label>Bread out of the oven at<input type="time" id="t" value="16:00"></label></div><ol id="sc"></ol><h2 style="margin-top:32px">Water temperature</h2><div class="w"><label>Dough target °F<input id="dt" type="number" value="78"></label><label>Flour °F<input id="ft" type="number" value="70"></label></div><div class="big" id="wt"></div><p>Based on flour, room and about 6° of friction from hand mixing.</p></section></main>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
